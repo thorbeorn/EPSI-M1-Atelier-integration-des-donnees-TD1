@@ -1,4 +1,4 @@
-# 📘 ATLIntegrationDonnee
+# 📘 ATL Integration des données
 
 Ce projet Java illustre une intégration simple de données à l’aide d’**Apache Spark**.  
 Il permet de charger un fichier de données (CSV, JSON, Parquet, etc.) dans un `Dataset<Row>` via une classe utilitaire `Master`.
